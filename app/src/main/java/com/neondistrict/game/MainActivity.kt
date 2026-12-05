@@ -117,6 +117,7 @@ private fun NeonDistrictApp(
             showGarage -> showGarage = false
             showSettings -> showSettings = false
             else -> started = false
+        }
     }
 
     Box(Modifier.fillMaxSize().background(Ink)) {
